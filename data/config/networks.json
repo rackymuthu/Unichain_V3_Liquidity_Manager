@@ -1,0 +1,94 @@
+{
+  "mainnet": {
+    "name": "Unichain Mainnet",
+    "chain_id": 130,
+    "rpc_url": "https://unichain-rpc.publicnode.com",
+    "is_poa": false,
+    "explorer_url": "https://uniscan.xyz",
+    "pool_manager_address": "0x1F98400000000000000000000000000000000004",
+    "state_view_address": "0x86e8631A016F9068C3f085fAF484Ee3F5fDee8f2",
+    "v3_factory_address": "0x1F98400000000000000000000000000000000003",
+    "v3_swap_router_address": "0x2626664c2603336E57B271c5C0b26F421741e481",
+    "v3_position_manager_address": "0x943e6e07a7E8E791dAFC44083e54041D743C46E9",
+    "v3_universal_router_address": "0x6ff5693b99212da76ad316178a184ab56d299b43",
+    "v3_quoter_v2_address": "0x73855d06DE49d0fe4A9c42636Ba96c62da12FF9C",
+    "permit2_address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+    "native_token": "ETH",
+    "wrapped_native": "0x4200000000000000000000000000000000000006",
+    "tokens": {
+      "ETH": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "address": "0x0000000000000000000000000000000000000000",
+        "decimals": 18,
+        "abi": "ERC20",
+        "coingecko_id": "ethereum",
+        "category": "native"
+      },
+      "WETH": {
+        "name": "Wrapped Ether",
+        "symbol": "WETH",
+        "address": "0x4200000000000000000000000000000000000006",
+        "decimals": 18,
+        "abi": "ERC20",
+        "coingecko_id": "weth",
+        "category": "wrapped"
+      },
+      "USDC": {
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+        "decimals": 6,
+        "abi": "ERC20",
+        "coingecko_id": "usd-coin",
+        "category": "stablecoin"
+      }
+    }
+  },
+  "testnet": {
+    "name": "Unichain Sepolia",
+    "chain_id": 1301,
+    "rpc_url": "https://unichain-sepolia-rpc.publicnode.com",
+    "is_poa": false,
+    "explorer_url": "https://sepolia.uniscan.xyz",
+    "pool_manager_address": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC",
+    "state_view_address": "0xc199F1072a74D4e905ABa1A84d9a45E2546B6222",
+    "v3_factory_address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "v3_swap_router_address": "0x94cC0AaC535CCDB3C01d6787D6413C739ae12bc4",
+    "v3_position_manager_address": "0xB7F724d6dDDFd008eFf5cc2834edDE5F9eF0d075",
+    "v3_universal_router_address": "0xd1AAE39293221B77B0C71fBD6dCb7Ea29Bb5B166",
+    "v3_quoter_v2_address": "0xC5290058841028F1614F3A6F0F5816cAd0df5E27",
+    "permit2_address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+    "native_token": "ETH",
+    "wrapped_native": "0x4200000000000000000000000000000000000006",
+    "tokens": {
+      "ETH": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "address": "0x0000000000000000000000000000000000000000",
+        "decimals": 18,
+        "abi": "ERC20",
+        "coingecko_id": "ethereum",
+        "category": "native"
+      },
+      "WETH": {
+        "name": "Wrapped Ether",
+        "symbol": "WETH",
+        "address": "0x4200000000000000000000000000000000000006",
+        "decimals": 18,
+        "abi": "ERC20",
+        "coingecko_id": "weth",
+        "category": "wrapped"
+      },
+      "USDC": {
+        "name": "USD Coin (Testnet)",
+        "symbol": "USDC",
+        "address": "0x31d0220469e10c4E71834a79b1f276d740d3768F",
+        "decimals": 6,
+        "abi": "ERC20",
+        "coingecko_id": "usd-coin",
+        "category": "stablecoin"
+      }
+    }
+  }
+} 

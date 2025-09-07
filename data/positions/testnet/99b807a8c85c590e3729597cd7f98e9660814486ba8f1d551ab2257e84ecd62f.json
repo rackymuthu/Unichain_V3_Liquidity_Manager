@@ -1,0 +1,46 @@
+{
+  "token_id": 417986,
+  "network": "testnet",
+  "status": "active",
+  "token0": "USDC",
+  "token1": "WETH",
+  "token0_address": "0x31d0220469e10c4E71834a79b1f276d740d3768F",
+  "token1_address": "0x4200000000000000000000000000000000000006",
+  "fee": 3000,
+  "pool_address": "0x8F463126bBEA80A10DF9Bf6FF5455B6B0292B34e",
+  "tick_lower": 177900,
+  "tick_upper": 199920,
+  "liquidity": 540347096628586038165504,
+  "current_price": 0.00015969408380890209,
+  "price_range": 200.0,
+  "price_lower": 5.317561897352502e+19,
+  "price_upper": 4.808185233919806e+20,
+  "amount0_deposited": 1.0,
+  "amount1_deposited": 0.0001,
+  "amount0_original": 1.0,
+  "amount1_original": 0.0001,
+  "tx_hash": "0x99b807a8c85c590e3729597cd7f98e9660814486ba8f1d551ab2257e84ecd62f",
+  "block_number": 26215532,
+  "gas_used": 479710,
+  "gas_price": 1000252,
+  "slippage": 1.0,
+  "created_at": "2025-07-21T08:49:22.905257",
+  "last_updated": "2025-07-21T08:49:22.905265",
+  "liquidity_changes": [
+    {
+      "action": "add",
+      "amount": 540347096628586038165504,
+      "percentage": 100.0,
+      "tx_hash": "0x99b807a8c85c590e3729597cd7f98e9660814486ba8f1d551ab2257e84ecd62f",
+      "timestamp": "2025-07-21T08:49:22.905269"
+    }
+  ],
+  "fees_collected": {
+    "token0_fees": 0,
+    "token1_fees": 0,
+    "last_collection": null,
+    "collection_history": []
+  },
+  "current_liquidity": 540347096628586038165504,
+  "liquidity_percentage_remaining": 100.0
+}
